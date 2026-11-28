@@ -1606,7 +1606,7 @@ const char* kModeNames[4] = { "STEP", "A / B", "FLAM", "HITS" };
 
     // the user's TB electronic logo, red and black, straight on the grey
     tblogo::drawTBLogo (kLogoBox);
-    drawModelName ("SDSV DRUM MACHINE", NSMidX (kLogoBox), 744.0, 9.5);
+    drawModelName ("SDSV DRUM MACHINE", NSMidX (kLogoBox) + 7.0, 744.0, 8.0);
 
     NSColor* ink = rgb (28, 28, 26);
     drawText ("TEMPO", boldFont (11.0), ink, kTopKnobX[0], kCaptionY);
