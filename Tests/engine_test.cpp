@@ -317,7 +317,7 @@ int main (int argc, char** argv)
     {
         Song s;
         s.setDefaults();
-        s.tempo = 133.5f;
+        s.tempo = 133.0f;
         s.swing = 0.125f;
         s.channels[3].tune = -5.0f;
         s.channels[6].mute = true;
@@ -366,6 +366,10 @@ int main (int argc, char** argv)
         std::fprintf (f, "TB SDSV Drum Machine 1\ntempo 90\n");
         std::fclose (f);
         check (! loadSession (path, t, st2), "half-written file is refused");
+        f = std::fopen (path, "w");
+        std::fprintf (f, "TB SDSV Drum Machine 1\ntempo 126.7\nend\n");
+        std::fclose (f);
+        check (loadSession (path, t, st2) && t.tempo == 127.0f, "a session saved at 126.7 BPM opens at a whole 127");
         f = std::fopen (path, "w");
         std::fprintf (f, "TB SDSV Drum Machine 1\nmaster 0.375\nend\n");
         std::fclose (f);

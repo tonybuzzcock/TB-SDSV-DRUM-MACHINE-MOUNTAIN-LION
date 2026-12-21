@@ -17,7 +17,7 @@ No samples are needed: the sounds are synthesised.
 
 ## Pages
 
-Top bar: PLAY/STOP (space bar), REC (R key), TEMPO 30–300 BPM, SWING, ACCENT, MASTER (drive into
+Top bar: PLAY/STOP (space bar), REC (R key), TEMPO 30–300 BPM in whole steps, SWING, ACCENT, MASTER (drive into
 the M-50 sidecar), SYNC **INT / MIDI**, and **MODULE RACK** (where TB Drum Machine had its KIT menu).
 
 - **PADS**: seven pads, KICK, SNARE, HI HAT, TOM 1 on top, TOM 2, TOM 3, CYMBAL below. The HI HAT pad
